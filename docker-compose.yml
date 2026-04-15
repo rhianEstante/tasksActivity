@@ -1,0 +1,9 @@
+services:
+  react-app:
+    image: node:22
+    tty: true
+    working_dir: /apps
+    volumes: 
+      - ./apps:/apps
+    ports:
+      - '8081:8081' 
